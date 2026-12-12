@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classroom Arcade</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f6f8fc;
+  color: #202124;
+}
+
+header {
+  background: white;
+  padding: 18px 35px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  background: #4285f4;
+  color: white;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.hero {
+  margin: 35px auto;
+  max-width: 1050px;
+  padding: 45px 25px;
+  background: #e8f0fe;
+  border-radius: 22px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin: 0 0 12px;
+}
+
+.hero p {
+  color: #555;
+}
+
+.search {
+  display: flex;
+  max-width: 600px;
+  margin: 25px auto 0;
+  gap: 8px;
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.search select,
+.search button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.search button {
+  background: #1a73e8;
+  color: white;
+  font-weight: bold;
+}
+
+main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 0 20px 50px;
+}
+
+h2.section-title {
+  margin-top: 40px;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+}
+
+.game {
+  background: white;
+  border-radius: 16px;
+  padding: 22px;
+  text-decoration: none;
+  color: #202124;
+  border: 1px solid #e5e5e5;
+  transition: 0.2s;
+}
+
+.game:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 7px 20px #00000015;
+}
+
+.game .emoji {
+  font-size: 42px;
+}
+
+.game h3 {
+  margin-bottom: 5px;
+}
+
+.game p {
+  color: #666;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: white;
+  color: #777;
+  font-size: 13px;
+}
+
+@media(max-width: 550px) {
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .search {
+    flex-wrap: wrap;
+  }
+
+  .search input {
+    flex-basis: 100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">C</div>
+  <h2>Classroom Arcade</h2>
+</header>
+
+<section class="hero">
+  <h1>Welcome to Classroom Arcade!</h1>
+  <p>Discover games, have fun, and explore.</p>
+
+  <form class="search" id="searchForm">
+    <input
+      id="searchInput"
+      type="text"
+      placeholder="Search Google or DuckDuckGo..."
+      required
+    >
+
+    <select id="searchEngine">
+      <option value="google">Google</option>
+      <option value="duck">DuckDuckGo</option>
+    </select>
+
+    <button type="submit">Search</button>
+  </form>
+</section>
+
+<main>
+
+<h2 class="section-title">🎮 All Games</h2>
+
+<div class="games">
+
+<a class="game" href="https://2048game.com/" target="_blank" rel="noopener">
+  <div class="emoji">🔢</div>
+  <h3>2048</h3>
+  <p>Combine numbers to reach 2048.</p>
+</a>
+
+<a class="game" href="https://tetris.com/play-tetris" target="_blank" rel="noopener">
+  <div class="emoji">🧱</div>
+  <h3>Tetris</h3>
+  <p>Fit the falling blocks together.</p>
+</a>
+
+<a class="game" href="https://www.chess.com/play" target="_blank" rel="noopener">
+  <div class="emoji">♟️</div>
+  <h3>Chess</h3>
+  <p>Challenge yourself at chess.</p>
+</a>
+
+<a class="game" href="https://slither.io/" target="_blank" rel="noopener">
+  <div class="emoji">🐍</div>
+  <h3>Slither.io</h3>
+  <p>Grow your snake and explore.</p>
+</a>
+
+<a class="game" href="https://agar.io/" target="_blank" rel="noopener">
+  <div class="emoji">🟣</div>
+  <h3>Agar.io</h3>
+  <p>Grow your cell in the arena.</p>
+</a>
+
+<a class="game" href="https://poki.com/" target="_blank" rel="noopener">
+  <div class="emoji">🎯</div>
+  <h3>Poki</h3>
+  <p>Explore lots of browser games.</p>
+</a>
+
+<a class="game" href="https://www.coolmathgames.com/" target="_blank" rel="noopener">
+  <div class="emoji">🕹️</div>
+  <h3>Coolmath Games</h3>
+  <p>Play puzzles and arcade games.</p>
+</a>
+
+<a class="game" href="https://sudoku.com/" target="_blank" rel="noopener">
+  <div class="emoji">🧩</div>
+  <h3>Sudoku</h3>
+  <p>Test your number skills.</p>
+</a>
+
+<a class="game" href="https://www.nytimes.com/games/wordle/index.html" target="_blank" rel="noopener">
+  <div class="emoji">🔤</div>
+  <h3>Wordle</h3>
+  <p>Guess the hidden word.</p>
+</a>
+
+<a class="game" href="https://lichess.org/" target="_blank" rel="noopener">
+  <div class="emoji">🏆</div>
+  <h3>Lichess</h3>
+  <p>Play chess and solve puzzles.</p>
+</a>
+
+</div>
+</main>
+
+<footer>
+  Classroom Arcade • An independent games website
+</footer>
+
+<script>
+document.getElementById("searchForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const query = document.getElementById("searchInput").value.trim();
+  const engine = document.getElementById("searchEngine").value;
+
+  if (!query) return;
+
+  const baseUrl = engine === "google"
+    ? "https://www.google.com/search?q="
+    : "https://duckduckgo.com/?q=";
+
+  window.open(baseUrl + encodeURIComponent(query), "_blank", "noopener");
+});
+</script>
+
+</body>
+</html>
